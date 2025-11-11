@@ -1,6 +1,6 @@
 # Knight's Travails
 
-Knight's Travails is a graph traversal problem to find the shortest path for a knight to travel between any two squares on a standard 8x8 chessboard.
+Knight's Travails is a graph traversal problem to find the shortest path for a knight to travel between any two squares on a standard 8x8 chessboard. Built as part of [The Odin Project](https://www.theodinproject.com/).
 
 ## Problem Description
 
